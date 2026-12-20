@@ -1,5 +1,7 @@
 # PolicyProof
 
+**Live demo:** https://policyproof-futureagi.vercel.app
+
 PolicyProof is a returns-and-refunds support console for **Future AGI Hacks, Track 04: Customer support and experience**. It resolves routine demo-store tickets against written clauses and sends unsupported cases to a human.
 
 ## How it avoids hallucinating
